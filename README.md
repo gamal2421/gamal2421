@@ -1,140 +1,85 @@
-<h1 align="center">👋 Hi, I’m @gamal</h1><p align="center">
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:F70000&height=190&section=header&text=Gamal&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer&descAlignY=58" width="100%" alt="Gamal, Software Developer" />
 
-  
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F70000&center=true&vCenter=true&width=600&lines=Welcome+Stranger.;%E2%98%9C%E2%98%B9%F0%9F%91%8D%E2%9A%90%F0%9F%92%A3%E2%98%9C+%F0%9F%92%A7%E2%9D%84%E2%98%BC%E2%98%BA%E2%9C%8C%E2%98%BA%E2%98%80%3B%E2%98%9C%E2%98%9F%E2%98%BA%E2%98%80%E2%98%9D+%E2%9C%8B%F0%9F%92%A7+%F0%9F%92%A3%E2%9C%AD+%F0%9F%8F%B1%E2%98%80%E2%9A%90%E2%98%BB%E2%9C%9E%E2%98%8C%E2%98%B9" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F70000&center=true&vCenter=true&width=600&lines=Welcome+Stranger.;%E2%98%9C%E2%98%B9%F0%9F%91%8D%E2%9A%90%F0%9F%92%A3%E2%98%9C+%F0%9F%92%A7%E2%9D%84%E2%98%BC%E2%98%BA%E2%9C%8C%E2%98%BA%E2%98%80%3B%E2%98%9C%E2%98%9F%E2%98%BA%E2%98%80%E2%98%9D+%E2%9C%8B%F0%9F%92%A7+%F0%9F%92%A3%E2%9C%AD+%F0%9F%8F%B1%E2%98%80%E2%9A%90%E2%98%BB%E2%9C%9E%E2%98%8C%E2%98%B9" alt="Welcome, stranger." />
 
+<br/>
 
+<a href="mailto:gamal29211@gmail.com"><img src="https://img.shields.io/badge/Email-F70000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/gamal2421"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
+</div>
 
----
+## About me
 
-## 🧠 About Me  
-I'm a passionate software developer with a strong interest in **AI, NLP, databases, game development, and full-stack engineering**.  
-I love solving complex problems and building scalable systems that make a difference.
+I build software across **Oracle and other databases, BI, backend, full-stack and AI**. I like hard problems, clean system design and things that run efficiently.
 
-🛠️ **Stack:** Java • Spring Boot • React • PostgreSQL • Oracle APEX • Firestore • Node.js • Python • Flutter • Dart • Godot • Lua • Roblox
+## What I'm building
 
----
-## 🚀 Featured Projects
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/gamal2421/Personal-Expenses-Manager">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gamal2421&repo=Personal-Expenses-Manager&theme=tokyonight&cache_seconds=300" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/gamal2421/COR">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gamal2421&repo=COR&theme=tokyonight&cache_seconds=300" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/gamal2421/SMS">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gamal2421&repo=SMS&theme=tokyonight&cache_seconds=300" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/gamal2421/library-management-system-">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gamal2421&repo=library-management-system-&theme=tokyonight&cache_seconds=300" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/gamal2421/THERENA">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gamal2421&repo=THERENA&theme=tokyonight&cache_seconds=300" />
-      </a>
-    </td>
-  </tr>
-</table>
+| Project | What it is | Built with |
+|---|---|---|
+| **Offline AI assistant** | A Siri-like voice assistant for iOS that works without internet | iOS, AI |
+| **Cairo Metro planner** | Finds routes with travel time, ticket price and stations passed | Java, JavaFX, graphs |
+| **Driver Helper** | Orders a driver's deliveries by closeness | Java, weighted graphs |
+| **Online printing platform** | Ordering, tracking and admin for print services | PostgreSQL, Python, React |
 
+## Featured repositories
 
----
+<div align="center">
 
+<a href="https://github.com/gamal2421/Personal-Expenses-Manager"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamal2421&repo=Personal-Expenses-Manager&theme=github_dark&title_color=F70000&icon_color=F70000" width="49%" alt="Personal Expenses Manager" /></a>
+<a href="https://github.com/gamal2421/COR"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamal2421&repo=COR&theme=github_dark&title_color=F70000&icon_color=F70000" width="49%" alt="COR" /></a>
+<a href="https://github.com/gamal2421/SMS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamal2421&repo=SMS&theme=github_dark&title_color=F70000&icon_color=F70000" width="49%" alt="SMS" /></a>
+<a href="https://github.com/gamal2421/library-management-system-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamal2421&repo=library-management-system-&theme=github_dark&title_color=F70000&icon_color=F70000" width="49%" alt="Library Management System" /></a>
+<a href="https://github.com/gamal2421/THERENA"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gamal2421&repo=THERENA&theme=github_dark&title_color=F70000&icon_color=F70000" width="49%" alt="THERENA" /></a>
 
-## 🎯 Skills & Technologies
+</div>
 
-**Languages & Web**  
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat&logo=nodered&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+## Tech stack
 
-**Game & Design**  
-![Roblox](https://img.shields.io/badge/Roblox-000000?style=flat&logo=roblox&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godot-engine&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat&logo=blender&logoColor=white)
-![Animation](https://img.shields.io/badge/Animator-FFD700?style=flat)
+**Languages and web**
 
-**Cloud & DevOps**  
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=flat&logo=firebase&logoColor=black)
+<img src="https://skillicons.dev/icons?i=java,python,js,dart,html,css,nodejs,react,spring,flutter" alt="Java, Python, JavaScript, Dart, HTML, CSS, Node.js, React, Spring Boot, Flutter" />
 
-**Database & Backend**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
+**Oracle and BI**
 
----
+![Oracle Database](https://img.shields.io/badge/Oracle_Database-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Oracle BI Publisher](https://img.shields.io/badge/Oracle_BI_Publisher-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-## 🌱 Currently Learning
+**Other databases, cloud and tools**
 
-- 🤖 Advanced **AI & NLP**  
-- 🧩 Game development with **Godot & Roblox**  
-- ☁️ Building apps on **Google Cloud**  
-- 🔁 Optimizing **database performance**
+<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,gcp" alt="PostgreSQL, MySQL, Firebase, Google Cloud" />
 
----
+![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white)
 
-## 🎮 Roblox
+## Currently learning
 
-Tester at **Prodigy** | Experienced with **executors & injectors** in Roblox development.
+- Advanced AI and NLP
+- Building apps on Google Cloud
+- Database performance tuning
 
-Check out my games and creations on Roblox:  
-🔗 [My Roblox Profile](https://www.roblox.com/home)
+## GitHub stats
 
----
+<div align="center">
 
-## 📊 GitHub Stats
+<img src="https://github-readme-stats.vercel.app/api?username=gamal2421&show_icons=true&theme=github_dark&title_color=F70000&icon_color=F70000" width="49%" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gamal2421&layout=compact&theme=github_dark&title_color=F70000" width="40%" alt="Top languages" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gamal2421&show_icons=true&theme=tokyonight" width="49%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gamal2421&layout=compact&theme=tokyonight" width="49%"/>
-</p>
+<img src="https://raw.githubusercontent.com/gamal2421/snk/output-svg-only/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
 
----
+</div>
 
-## 🐍 Contribution Activity
+## Fun fact
 
-![snake gif](https://github.com/gamal2421/snk/blob/output-svg-only/github-contribution-grid-snake-dark.svg)
+I'm an **INTJ-T**, obsessed with logic, strategy and system design. From databases to backend systems, I love making things efficient and intelligent.
 
----
+<div align="center">
 
-## 📫 Contact Me
+**Let's connect and build something amazing.**
 
-📧 **Email:** gamal29211@gmail.com  
-🌐 **GitHub:** [@gamal2421](https://github.com/gamal2421)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:F70000&height=100&section=footer" width="100%" alt="" />
 
----
-
-## ⚡ Fun Fact  
-I'm an **INTJ-T** — obsessed with logic, strategy, and system design.  
-From backend systems to game engines, I love making things **efficient and intelligent**.
-
----
-
-<p align="center">
-  🚀 Let’s connect and build something amazing!
-</p>
+</div>
